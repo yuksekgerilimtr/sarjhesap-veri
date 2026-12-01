@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ŞarjHesap</title>
+<meta name="description" content="Şarj fiyatlarını karşılaştır, elektrikliye geçmeye değer mi hesapla.">
+<meta name="theme-color" content="#1B7F5A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ŞarjHesap">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>ŞarjHesap</h1>
+  <button class="icon-btn" id="aboutBtn" aria-label="Hakkında">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+  </button>
+</header>
+
+<div id="installTip" class="install-tip" hidden>
+  <span>Uygulama gibi kullanmak için: alttaki <b>Paylaş</b> düğmesine <svg class="inline-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l4 4-1.4 1.4L13 6.8V15h-2V6.8L9.4 8.4 8 7zM5 10h3v2H6v8h12v-8h-2v-2h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1z"/></svg> dokun, sonra <b>Ana Ekrana Ekle</b>'yi seç.</span>
+  <button class="icon-btn small" id="installClose" aria-label="Kapat">✕</button>
+</div>
+
+<main>
+  <section id="tab-prices" class="tab"></section>
+  <section id="tab-calc" class="tab" hidden></section>
+  <section id="tab-saved" class="tab" hidden></section>
+</main>
+
+<div id="sticky" class="sticky" hidden></div>
+
+<nav class="tabbar">
+  <button data-tab="prices" class="active">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13,2 L4,14 H11 L10,22 L20,9 H13 Z"/></svg>
+    <span>Şarj fiyatları</span>
+  </button>
+  <button data-tab="calc">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6,2 H18 A2,2 0 0 1 20,4 V20 A2,2 0 0 1 18,22 H6 A2,2 0 0 1 4,20 V4 A2,2 0 0 1 6,2 Z M7,5 V9 H17 V5 Z M7,12 V14 H9 V12 Z M11,12 V14 H13 V12 Z M15,12 V14 H17 V12 Z M7,16 V18 H9 V16 Z M11,16 V18 H13 V16 Z M15,16 V18 H17 V16 Z"/></svg>
+    <span>Hesap yap</span>
+  </button>
+  <button data-tab="saved">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    <span>Kayıtlarım</span>
+  </button>
+</nav>
+
+<div id="toast" class="toast" hidden></div>
+<div id="modalRoot"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
