@@ -9,3 +9,7 @@
 
 Fiyatlar firmaların yayımladığı tarifelerden derlenir, bilgi amaçlıdır.
 Kaynak: [Yüksek Gerilim](https://yuksekgerilim.com)
+
+## Web sürümü (iPhone için)
+
+`docs/` klasörü ŞarjHesap'ın tarayıcıda çalışan sürümüdür. iPhone'da Safari ile açılır, "Ana Ekrana Ekle" ile uygulama gibi kullanılır. GitHub Pages bu klasörü yayınlar. Fiyatları her açılışta bu depodaki `prices.json` dosyasından okur, yani haftalık fiyat güncellemesi web sürümüne de kendiliğinden yansır. Hesap yöntemi ve metinler Android uygulamasıyla aynıdır.
