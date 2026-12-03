@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "fuel": {
-    "benzin": 68.40,
-    "motorin": 84.60,
-    "lpg": 50.70,
+    "benzin": 72.70,
+    "motorin": 91.50,
+    "lpg": 46.50,
     "region": "İstanbul Avrupa yakası"
   },
   "homeElectricity": 5.18,
