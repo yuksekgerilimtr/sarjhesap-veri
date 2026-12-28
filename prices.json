@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "fuel": {
     "benzin": 77.40,
     "motorin": 89.20,
@@ -7,6 +7,7 @@
     "region": "İstanbul Avrupa yakası"
   },
   "homeElectricity": 5.18,
+  "homeTariff": { "low": 3.24, "high": 4.86, "overLimit": 6.84, "limitKwh": 3000 },
   "operators": [
     { "name": "5Şarj", "ac": [8.99], "dc": [15.90] },
     { "name": "Aksa Şarj", "ac": [9.90, 10.90], "dc": [11.99, 13.99] },

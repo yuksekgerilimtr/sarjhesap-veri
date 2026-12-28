@@ -1,0 +1,105 @@
+{
+  "updated": "2026-12-28",
+  "holders": [
+    {"id": "allianz-ev-kasko", "label": "Allianz elektrikli araç kaskosu"},
+    {"id": "axess", "label": "Axess"},
+    {"id": "bankkart", "label": "Bankkart"},
+    {"id": "bonus", "label": "Bonus"},
+    {"id": "isbank-troy", "label": "İş Bankası TROY kart"},
+    {"id": "qnb", "label": "QNB kredi kartı"},
+    {"id": "world", "label": "World (Yapı Kredi)"}
+  ],
+  "campaigns": [
+    {
+      "id": "allianz-esarj-2026-12",
+      "who": "Allianz elektrikli araç kaskosu",
+      "holder": "allianz-ev-kasko",
+      "operator": "Eşarj",
+      "types": ["ac", "dc"],
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "benefit": "%10 Eşarj puanı, en çok 500 puan",
+      "terms": "Eşarj'da tek seferde 400 ₺ ve üzeri her şarjda.",
+      "how": "Allianz'ım uygulamasında Allianz 365 Dünyası'ndan kod al, Eşarj uygulamasında Kampanya bölümüne ekle. Kod her ay yenileniyor.",
+      "url": "https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/kampanyalar/elektrikli-arac-sarj-kampanyasi.html"
+    },
+    {
+      "id": "qnb-2026-12",
+      "who": "QNB kredi kartı",
+      "holder": "qnb",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "benefit": "Her 750 ₺ şarja 50 ₺ puan, en çok 500 ₺",
+      "terms": "Aynı firmada günde bir kez sayılır. Miles&Smiles ve ticari kartlar hariç.",
+      "how": "Şarjdan önce QNB Mobil'den katıl ya da SARJ yazıp 2273'e SMS gönder.",
+      "url": "https://www.qnbcard.com.tr/kampanyalar/elektrikli-arac-sarj-istasyonlarinda-500-tlye-varan-parapuan-kazanin-43761"
+    },
+    {
+      "id": "isbank-troy-2026-12",
+      "who": "İş Bankası, Maximum ve Maximiles",
+      "holder": "isbank-troy",
+      "start": "2026-12-01",
+      "end": "2027-01-04",
+      "benefit": "%20 puan, şarj başına 100 ₺, toplam 500 ₺",
+      "terms": "Yalnız TROY logolu kartlar, aidatsız kartlar hariç. 400 ₺ ve üzeri, 3.000 ₺ altı ödemeler. Geçerli firmaların listesi resmî sayfada.",
+      "how": "Maximum Mobil ya da İşCep'te Kampanyalar bölümünde KATIL düğmesine bas.",
+      "url": "https://www.maximiles.com.tr/kampanyalar/elektrikli-sarj-istasyonlari-harcamalariniza-500-tl-maxipuan-firsati"
+    },
+    {
+      "id": "bankkart-2026-12",
+      "who": "Bankkart",
+      "holder": "bankkart",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "benefit": "%20 Jest Lira, toplam en çok 750 ₺",
+      "terms": "Tek seferde yapılan her şarj ödemesinde. Başak, Ticari, Business ve Jest Ücretsiz kartlar hariç, yalnız asıl kart sahibi katılabilir. Geçerli firmaların listesi resmî sayfada.",
+      "how": "Ödemeden önce Bankkart Mobil'den ya da bankkart.com.tr'den katıl.",
+      "url": "https://www.bankkart.com.tr/kampanyalar/akaryakit/elektrikli-sarj-istasyonlarinda-750-tl-jest-lira"
+    },
+    {
+      "id": "bonus-shell-2026-12",
+      "who": "Garanti BBVA Bonus, Shell Recharge",
+      "holder": "bonus",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "benefit": "%50 bonus, toplam en çok 750 ₺",
+      "terms": "Shell Recharge uygulamasında tek seferde 500 ₺ ve üzeri şarjda, günde bir kez. Altın Bonus, Bonus Paracard ve Bonus Flexi hariç.",
+      "how": "İlk şarjdan önce BonusFlaş'ta HEMEN KATIL düğmesine bas, şarjı Shell Recharge uygulamasından başlat.",
+      "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi"
+    },
+    {
+      "id": "world-wat-2026-12",
+      "who": "Yapı Kredi World, WAT Mobilite",
+      "holder": "world",
+      "operator": "WAT Mobilite",
+      "types": ["ac", "dc"],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "benefit": "Her 400 ₺ ve üzeri şarja 100 ₺ puan, dördüncüye 135 ₺, toplam 435 ₺",
+      "terms": "Farklı günlerde yapılan ödemeler sayılır. Yapı Kredi bireysel kredi kartı ve TLcard geçerli. Business, World Eko ve başka bankaların World kartları hariç.",
+      "how": "World Mobil'de kampanyaya katıl. Katılmadan puan yüklenmez.",
+      "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik"
+    },
+    {
+      "id": "otopriz-favori",
+      "who": "Otopriz",
+      "operator": "Otopriz",
+      "types": ["dc"],
+      "start": "2026-09-14",
+      "benefit": "Seçtiğin 2 istasyonda %10 indirim",
+      "terms": "Yalnız hızlı şarj (DC). Herkese açık.",
+      "how": "Otopriz uygulamasında Profil, Kampanyalar bölümünden 2 istasyon seç. İndirim kendiliğinden uygulanır.",
+      "url": "https://otopriz.com.tr/kampanyalar/favori-istasyon-kampanyasi/kampanya-detaylari"
+    },
+    {
+      "id": "otopriz-gunu",
+      "who": "Otopriz Günü",
+      "operator": "Otopriz",
+      "types": ["dc"],
+      "benefit": "Her ayın son günü %30 indirim",
+      "terms": "Yalnız hızlı şarj (DC). Herkese açık, kullanım sınırı yok.",
+      "how": "Katılman gerekmiyor, o gün yapılan şarja indirim uygulanır.",
+      "url": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari"
+    }
+  ]
+}
