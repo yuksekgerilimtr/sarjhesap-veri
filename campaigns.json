@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-28",
   "holders": [
+    {"id": "axess", "label": "Akbank Axess"},
     {"id": "allianz-ev-kasko", "label": "Allianz elektrikli araç kaskosu"},
-    {"id": "axess", "label": "Axess"},
-    {"id": "bankkart", "label": "Bankkart"},
-    {"id": "bonus", "label": "Bonus"},
+    {"id": "bonus", "label": "Garanti BBVA Bonus"},
     {"id": "isbank-troy", "label": "İş Bankası TROY kart"},
     {"id": "qnb", "label": "QNB kredi kartı"},
-    {"id": "world", "label": "World (Yapı Kredi)"}
+    {"id": "world", "label": "Yapı Kredi World"},
+    {"id": "bankkart", "label": "Ziraat Bankası Bankkart"}
   ],
   "campaigns": [
     {
@@ -47,7 +47,7 @@
     },
     {
       "id": "bankkart-2026-12",
-      "who": "Bankkart",
+      "who": "Ziraat Bankası Bankkart",
       "holder": "bankkart",
       "start": "2026-12-01",
       "end": "2026-12-31",
